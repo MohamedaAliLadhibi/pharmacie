@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produits - Tunisia Health Shop</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/products.css">
+    <link rel="stylesheet" href="css/cart.css">
+</head>
+<body>
+    <!-- Header will be loaded here by header.js (includes cart modal) -->
+    <div id="header-container">
+        <div style="text-align: center; padding: 20px; background: #ffeb3b; color: #333;">
+            Loading header...
+        </div>
+    </div>
+
+    <!-- Products Page Content -->
+    <main>
+        <section class="section products-section section-bg">
+            <div class="container">
+                <div class="products-header">
+                    <h1 class="section-title">Nos Produits</h1>
+                    <p class="hero-description text-center">
+                        Découvrez notre sélection de produits de santé et bien-être soigneusement choisis 
+                        pour leur qualité et leur efficacité.
+                    </p>
+                </div>
+                
+                <!-- Filtres par Catégorie -->
+                <div class="products-filters">
+                    <button class="filter-btn active" data-category="all">
+                        <i class="fas fa-th-large"></i>
+                        Tous les Produits
+                    </button>
+                    <button class="filter-btn" data-category="vitamins">
+                        <i class="fas fa-capsules"></i>
+                        Vitamines
+                    </button>
+                    <button class="filter-btn" data-category="sports">
+                        <i class="fas fa-dumbbell"></i>
+                        Nutrition Sportive
+                    </button>
+                    <button class="filter-btn" data-category="beauty">
+                        <i class="fas fa-spa"></i>
+                        Beauté & Soins
+                    </button>
+                    <button class="filter-btn" data-category="immune">
+                        <i class="fas fa-shield-virus"></i>
+                        Système Immunitaire
+                    </button>
+                    <button class="filter-btn" data-category="supplements">
+                        <i class="fas fa-tablets"></i>
+                        Compléments
+                    </button>
+                    <button class="filter-btn" data-category="medical-devices">
+                        <i class="fas fa-stethoscope"></i>
+                        Dispositifs Médicaux
+                    </button>
+                </div>
+
+                <!-- En-tête des Résultats de Recherche -->
+                <div class="search-results-header" id="searchResultsHeader" style="display: none;"></div>
+
+                <!-- Grille des Produits (chargée par JavaScript) -->
+                <div class="products-grid" id="productsGrid">
+                    <!-- Les produits seront chargés ici par JavaScript -->
+                </div>
+
+                <!-- Section des Nouveaux Produits -->
+                <div class="featured-products">
+                    <h2 class="section-title">Nos Nouveaux Produits</h2>
+                    <div class="products-grid" id="newProductsGrid">
+                        <!-- Les nouveaux produits seront chargés ici par JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Tunisia Health Shop</h3>
+                <p>Votre pharmacie en ligne de confiance pour des produits de santé authentiques en Tunisie. Qualité, sécurité et service exceptionnel.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Liens Rapides</h3>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="products.html">Produits</a></li>
+                    <li><a href="about.html">À Propos</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="shipment.html">Livraison</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Catégories</h3>
+                <ul>
+                    <li><a href="products.html?category=vitamins">Vitamines</a></li>
+                    <li><a href="products.html?category=sports">Nutrition Sportive</a></li>
+                    <li><a href="products.html?category=beauty">Beauté & Soins</a></li>
+                    <li><a href="products.html?category=immune">Immunité</a></li>
+                    <li><a href="products.html?category=supplements">Compléments</a></li>
+                    <li><a href="products.html?category=medical-devices">Dispositifs Médicaux</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p><i class="fas fa-map-marker-alt"></i> issatkas, Tunis 1200</p>
+                <p><i class="fas fa-phone"></i> +216 50</p>
+                <p><i class="fas fa-envelope"></i> contact@pharmacare.tn</p>
+                <p><i class="fas fa-clock"></i> Lun - Ven: 8h-18h, Sam: 9h-13h</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Tunisia Health Shop. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts - IMPORTANT: header.js must be first -->
+    <script src="header.js"></script>
+    <script src="products-data.js"></script>
+    <script src="products.js"></script>
+</body>
+</html>

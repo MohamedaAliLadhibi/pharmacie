@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Tunisia Health Shop</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/cart.css">
+    <style>
+        .contact-section {
+            padding: 4rem 0;
+            background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+        }
+
+        .contact-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .contact-info {
+            background: white;
+            padding: 3rem;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--light-gray);
+        }
+
+        .contact-info h2 {
+            color: var(--primary);
+            margin-bottom: 2rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+            margin-bottom: 2.5rem;
+            padding: 1.5rem;
+            background: var(--light);
+            border-radius: var(--radius);
+            transition: var(--transition);
+        }
+
+        .contact-item:hover {
+            transform: translateX(10px);
+            box-shadow: var(--shadow);
+        }
+
+        .contact-item i {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-top: 0.25rem;
+            background: rgba(37, 99, 235, 0.1);
+            padding: 1rem;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .contact-details h3 {
+            color: var(--dark);
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        .contact-details p {
+            color: var(--gray);
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .contact-form-container {
+            background: white;
+            padding: 3rem;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--light-gray);
+        }
+
+        .contact-form-container h2 {
+            color: var(--primary);
+            margin-bottom: 2rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .form-input,
+        .form-select,
+        .form-textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid var(--light-gray);
+            border-radius: var(--radius);
+            font-size: 1rem;
+            transition: var(--transition);
+            background: var(--light);
+        }
+
+        .form-input:focus,
+        .form-select:focus,
+        .form-textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            background: white;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+
+        .form-textarea {
+            resize: vertical;
+            min-height: 120px;
+            font-family: inherit;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 1.25rem;
+            background: var(--gradient-primary);
+            color: white;
+            border: none;
+            border-radius: var(--radius);
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            box-shadow: var(--shadow);
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .map-container {
+            margin-top: 3rem;
+            background: white;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--light-gray);
+        }
+
+        .map-placeholder {
+            height: 300px;
+            background: linear-gradient(135deg, var(--primary-light), var(--primary));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .map-placeholder i {
+            font-size: 3rem;
+        }
+
+        .business-hours {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: var(--radius);
+            margin-top: 2rem;
+        }
+
+        .business-hours h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .hours-list {
+            list-style: none;
+        }
+
+        .hours-list li {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.5rem 0;
+            border-bottom: 1px solid var(--light-gray);
+        }
+
+        .hours-list li:last-child {
+            border-bottom: none;
+        }
+
+        @media (max-width: 768px) {
+            .contact-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .contact-info,
+            .contact-form-container {
+                padding: 2rem;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-item {
+                padding: 1rem;
+            }
+
+            .contact-item i {
+                padding: 0.75rem;
+                width: 40px;
+                height: 40px;
+                font-size: 1.2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .contact-container {
+                padding: 0 1rem;
+            }
+
+            .contact-info,
+            .contact-form-container {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-prescription-bottle-alt"></i>
+                <span>Tunisia Health Shop</span>
+            </a>
+            
+            <!-- Barre de recherche -->
+            <div class="search-container">
+                <form class="search-form">
+                    <input type="text" class="search-input" placeholder="Rechercher des produits...">
+                    <button type="submit" class="search-button">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <div class="search-results"></div>
+                </form>
+            </div>
+
+            <button class="mobile-search-toggle">
+                <i class="fas fa-search"></i>
+            </button>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="products.html">Produits</a></li>
+                    <li><a href="about.html">À Propos</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="shipment.html">panier</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <div class="cart-icon" id="cartIcon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Panier Modal -->
+ 
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <!-- Indicateur de Panier -->
+    <div class="cart-indicator" id="cartIndicator"></div>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="contact-container">
+            <h1 class="section-title">Contactez-Nous</h1>
+            <p class="hero-description text-center" style="margin-bottom: 3rem;">
+                Nous sommes là pour répondre à toutes vos questions. N'hésitez pas à nous contacter !
+            </p>
+
+            <div class="contact-content">
+                <!-- Informations de Contact -->
+                <div class="contact-info animate-slide-in-left">
+                    <h2>
+                        <i class="fas fa-info-circle"></i>
+                        Informations de Contact
+                    </h2>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div class="contact-details">
+                            <h3>Adresse</h3>
+                            <p>
+                                Issatkas<br>
+                                Tunis 1200, Tunisie
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div class="contact-details">
+                            <h3>Téléphone</h3>
+                            <p>+216 50 123 456</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>contact@tunisiahealthshop.tn</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div class="contact-details">
+                            <h3>Heures d'Ouverture</h3>
+                            <p>
+                                Lundi - Vendredi: 8h00 - 18h00<br>
+                                Samedi: 9h00 - 13h00<br>
+                                Dimanche: Fermé
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Horaires d'ouverture détaillés -->
+                    <div class="business-hours">
+                        <h3>
+                            <i class="fas fa-calendar-alt"></i>
+                            Horaires Détaillés
+                        </h3>
+                        <ul class="hours-list">
+                            <li>
+                                <span>Lundi</span>
+                                <span>8h00 - 18h00</span>
+                            </li>
+                            <li>
+                                <span>Mardi</span>
+                                <span>8h00 - 18h00</span>
+                            </li>
+                            <li>
+                                <span>Mercredi</span>
+                                <span>8h00 - 18h00</span>
+                            </li>
+                            <li>
+                                <span>Jeudi</span>
+                                <span>8h00 - 18h00</span>
+                            </li>
+                            <li>
+                                <span>Vendredi</span>
+                                <span>8h00 - 18h00</span>
+                            </li>
+                            <li>
+                                <span>Samedi</span>
+                                <span>9h00 - 13h00</span>
+                            </li>
+                            <li>
+                                <span>Dimanche</span>
+                                <span>Fermé</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Formulaire de Contact -->
+                <div class="contact-form-container animate-slide-in-right">
+                    <h2>
+                        <i class="fas fa-paper-plane"></i>
+                        Envoyez-nous un Message
+                    </h2>
+                    
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName" class="form-label">Prénom *</label>
+                                <input type="text" id="firstName" name="firstName" class="form-input" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName" class="form-label">Nom *</label>
+                                <input type="text" id="lastName" name="lastName" class="form-input" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email *</label>
+                            <input type="email" id="email" name="email" class="form-input" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone" class="form-label">Téléphone</label>
+                            <input type="tel" id="phone" name="phone" class="form-input">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject" class="form-label">Sujet *</label>
+                            <select id="subject" name="subject" class="form-select" required>
+                                <option value="">Choisir un sujet</option>
+                                <option value="general">Question Générale</option>
+                                <option value="product">Question sur un Produit</option>
+                                <option value="order">Suivi de Commande</option>
+                                <option value="technical">Problème Technique</option>
+                                <option value="partnership">Partenariat</option>
+                                <option value="other">Autre</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message *</label>
+                            <textarea id="message" name="message" class="form-textarea" placeholder="Décrivez votre demande en détail..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-paper-plane"></i>
+                            Envoyer le Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Carte -->
+            <div class="map-container animate-fade-in-up">
+                <div class="map-placeholder">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <h3>Notre Localisation</h3>
+                    <p>Issatkas, Tunis 1200</p>
+                    <a href="https://maps.google.com" target="_blank" class="btn btn-outline" style="color: white; border-color: white;">
+                        <i class="fas fa-external-link-alt"></i>
+                        Voir sur Google Maps
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Tunisia Health Shop</h3>
+                <p>Votre pharmacie en ligne de confiance pour des produits de santé authentiques en Tunisie. Qualité, sécurité et service exceptionnel.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Liens Rapides</h3>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="products.html">Produits</a></li>
+                    <li><a href="about.html">À Propos</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="shipment.html">Livraison</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Catégories</h3>
+                <ul>
+                    <li><a href="products.html?category=vitamins">Vitamines</a></li>
+                    <li><a href="products.html?category=sports">Nutrition Sportive</a></li>
+                    <li><a href="products.html?category=beauty">Beauté & Soins</a></li>
+                    <li><a href="products.html?category=immune">Immunité</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Issatkas, Tunis 1200</p>
+                <p><i class="fas fa-phone"></i> +216 50 123 456</p>
+                <p><i class="fas fa-envelope"></i> contact@tunisiahealthshop.tn</p>
+                <p><i class="fas fa-clock"></i> Lun - Ven: 8h-18h, Sam: 9h-13h</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Tunisia Health Shop. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/search.js"></script>
+
+    <script>
+        // Gestion du formulaire de contact
+        document.addEventListener('DOMContentLoaded', function() {
+            const contactForm = document.getElementById('contactForm');
+            
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Récupérer les données du formulaire
+                    const formData = {
+                        firstName: document.getElementById('firstName').value,
+                        lastName: document.getElementById('lastName').value,
+                        email: document.getElementById('email').value,
+                        phone: document.getElementById('phone').value,
+                        subject: document.getElementById('subject').value,
+                        message: document.getElementById('message').value
+                    };
+                    
+                    // Simulation d'envoi
+                    const submitBtn = contactForm.querySelector('.submit-btn');
+                    const originalText = submitBtn.innerHTML;
+                    
+                    // Animation de chargement
+                    submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Envoi en cours...';
+                    submitBtn.disabled = true;
+                    
+                    // Simuler l'envoi
+                    setTimeout(() => {
+                        // Afficher notification de succès
+                        if (window.pharmaCareApp) {
+                            window.pharmaCareApp.showNotification(
+                                'Merci pour votre message! Nous vous répondrons dans les plus brefs délais.',
+                                'success'
+                            );
+                        } else {
+                            alert('Merci pour votre message! Nous vous répondrons dans les plus brefs délais.');
+                        }
+                        
+                        // Réinitialiser le formulaire
+                        contactForm.reset();
+                        
+                        // Restaurer le bouton
+                        submitBtn.innerHTML = originalText;
+                        submitBtn.disabled = false;
+                    }, 2000);
+                });
+            }
+        });
+    </script>
+</body>
+</html>

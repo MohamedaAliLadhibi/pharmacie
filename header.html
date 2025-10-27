@@ -1,0 +1,67 @@
+
+<header>
+    <div class="header-container">
+        <a href="index.html" class="logo">
+            <i class="fas fa-prescription-bottle-alt"></i>
+            <span>Tunisia health shop</span>
+        </a>
+        
+        <!-- Barre de recherche -->
+        <div class="search-container">
+            <form class="search-form">
+                <input type="text" class="search-input" placeholder="Rechercher des produits...">
+                <button type="submit" class="search-button">
+                    <i class="fas fa-search"></i>
+                </button>
+                <div class="search-results"></div>
+            </form>
+        </div>
+
+        <button class="mobile-search-toggle">
+            <i class="fas fa-search"></i>
+        </button>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="products.html">Produits</a></li>
+                <li><a href="about.html">À Propos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="shipment.html">panier</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <div class="cart-icon" id="cartIcon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Panier Modal - Now in header since it's used across all pages -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-header">
+            <h2 class="cart-title">Votre Panier</h2>
+            <button class="close-cart" id="closeCart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Les articles du panier seront ajoutés ici par JavaScript -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">0.00 TND</span>
+            </div>
+            <div class="cart-actions">
+                <button class="cart-action-btn continue-shopping" id="continueShopping">Continuer les Achats</button>
+                <button class="cart-action-btn checkout-btn">Commander</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Indicateur de Panier -->
+    <div class="cart-indicator" id="cartIndicator"></div>
+</header>

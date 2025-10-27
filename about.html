@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À Propos - Tunisia Health Shop</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/cart.css">
+    <style>
+        .about-section {
+            padding: 4rem 0;
+            background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+        }
+
+        .about-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .about-hero {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .about-hero h1 {
+            margin-bottom: 1.5rem;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .about-text {
+            background: white;
+            padding: 3rem;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--light-gray);
+        }
+
+        .about-text h2 {
+            color: var(--primary);
+            margin: 2.5rem 0 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .about-text h2:first-child {
+            margin-top: 0;
+        }
+
+        .about-text p {
+            color: var(--gray);
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+        }
+
+        .values-grid {
+            display: grid;
+            gap: 2rem;
+            margin: 2.5rem 0;
+        }
+
+        .value-card {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: var(--radius);
+            text-align: center;
+            transition: var(--transition);
+            border: 1px solid transparent;
+        }
+
+        .value-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+            border-color: var(--primary-light);
+        }
+
+        .value-card i {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            background: rgba(37, 99, 235, 0.1);
+            padding: 1.5rem;
+            border-radius: 50%;
+            width: 80px;
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .value-card h3 {
+            color: var(--dark);
+            margin-bottom: 1rem;
+        }
+
+        .value-card p {
+            color: var(--gray);
+            margin: 0;
+        }
+
+        .about-stats {
+            background: white;
+            padding: 3rem;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--light-gray);
+            text-align: center;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .stat {
+            padding: 2rem;
+            background: var(--light);
+            border-radius: var(--radius);
+            transition: var(--transition);
+        }
+
+        .stat:hover {
+            transform: scale(1.05);
+            box-shadow: var(--shadow);
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .stat-label {
+            color: var(--dark);
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        .team-section {
+            margin-top: 4rem;
+            padding: 4rem 0;
+            background: var(--gradient-primary);
+            border-radius: var(--radius-lg);
+        }
+
+        .team-section h2 {
+            color: white;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .team-member {
+            background: white;
+            padding: 2rem;
+            border-radius: var(--radius);
+            text-align: center;
+            box-shadow: var(--shadow-lg);
+            transition: var(--transition);
+        }
+
+        .team-member:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .member-avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: var(--gradient-secondary);
+            margin: 0 auto 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2.5rem;
+        }
+
+        .member-name {
+            color: var(--dark);
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        .member-role {
+            color: var(--primary);
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .member-bio {
+            color: var(--gray);
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        .mission-vision {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+
+        .mission-card, .vision-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            border-left: 4px solid var(--primary);
+        }
+
+        .mission-card h3, .vision-card h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        @media (max-width: 768px) {
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .about-text, .about-stats {
+                padding: 2rem;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .mission-vision {
+                grid-template-columns: 1fr;
+            }
+
+            .team-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .value-card {
+                padding: 1.5rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .about-container {
+                padding: 0 1rem;
+            }
+
+            .about-text, .about-stats {
+                padding: 1.5rem;
+            }
+
+            .stat {
+                padding: 1.5rem;
+            }
+
+            .stat-number {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-prescription-bottle-alt"></i>
+                <span>Tunisia Health Shop</span>
+            </a>
+            
+            <!-- Barre de recherche -->
+            <div class="search-container">
+                <form class="search-form">
+                    <input type="text" class="search-input" placeholder="Rechercher des produits...">
+                    <button type="submit" class="search-button">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <div class="search-results"></div>
+                </form>
+            </div>
+
+            <button class="mobile-search-toggle">
+                <i class="fas fa-search"></i>
+            </button>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="products.html">Produits</a></li>
+                    <li><a href="about.html" class="active">À Propos</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="shipment.html">panier</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <div class="cart-icon" id="cartIcon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <!-- Indicateur de Panier -->
+    <div class="cart-indicator" id="cartIndicator"></div>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="about-container">
+            <div class="about-hero animate-fade-in-up">
+                <h1>À Propos de Tunisia Health Shop</h1>
+                <p class="hero-description">
+                    Découvrez l'histoire, la mission et les valeurs qui font de Tunisia Health Shop 
+                    votre partenaire de confiance en matière de santé et bien-être en Tunisie.
+                </p>
+            </div>
+
+            <div class="about-content">
+                <!-- Contenu Principal -->
+                <div class="about-text animate-slide-in-left">
+                    <h2>
+                        <i class="fas fa-heartbeat"></i>
+                        Notre Mission
+                    </h2>
+                    <p>
+                        Tunisia Health Shop a été créé avec une mission simple mais essentielle : 
+                        rendre les produits de santé de qualité accessibles à tous les Tunisiens. 
+                        Nous croyons fermement que chacun mérite d'avoir accès à des compléments 
+                        alimentaires authentiques et des produits de bien-être de haute qualité, 
+                        sans compromis sur la sécurité et l'efficacité.
+                    </p>
+
+                    <h2>
+                        <i class="fas fa-history"></i>
+                        Notre Histoire
+                    </h2>
+                    <p>
+                        Fondé en 2024 par une équipe de pharmaciens passionnés, Tunisia Health Shop est né 
+                        du constat que de nombreux Tunisiens avaient du mal à trouver des produits 
+                        de santé spécifiques et authentiques sur le marché local. Face à ce défi, 
+                        notre équipe s'est donnée pour objectif de combler cette lacune en créant 
+                        une plateforme fiable, transparente et accessible à tous.
+                    </p>
+
+                    <div class="mission-vision">
+                        <div class="mission-card">
+                            <h3>
+                                <i class="fas fa-bullseye"></i>
+                                Notre Mission
+                            </h3>
+                            <p>
+                                Offrir un accès facile à des produits de santé authentiques, 
+                                avec un service client exceptionnel et des conseils d'experts.
+                            </p>
+                        </div>
+                        <div class="vision-card">
+                            <h3>
+                                <i class="fas fa-eye"></i>
+                                Notre Vision
+                            </h3>
+                            <p>
+                                Devenir la référence incontournable en matière de santé 
+                                et bien-être en Tunisie, en innovant constamment pour 
+                                répondre aux besoins de nos clients.
+                            </p>
+                        </div>
+                    </div>
+
+                    <h2>
+                        <i class="fas fa-star"></i>
+                        Nos Valeurs
+                    </h2>
+                    <div class="values-grid">
+                        <div class="value-card">
+                            <i class="fas fa-check-circle"></i>
+                            <h3>Authenticité</h3>
+                            <p>
+                                Tous nos produits sont sourcés auprès de fabricants agréés 
+                                avec des certificats d'authenticité et des contrôles qualité stricts.
+                            </p>
+                        </div>
+                        <div class="value-card">
+                            <i class="fas fa-graduation-cap"></i>
+                            <h3>Expertise</h3>
+                            <p>
+                                Notre équipe de pharmaciens diplômés vous conseille pour 
+                                faire les meilleurs choix pour votre santé et votre bien-être.
+                            </p>
+                        </div>
+                        <div class="value-card">
+                            <i class="fas fa-heart"></i>
+                            <h3>Engagement</h3>
+                            <p>
+                                Nous nous engageons à vous offrir les meilleurs produits 
+                                et services, avec un suivi personnalisé et un support continu.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Statistiques -->
+                <div class="about-stats animate-slide-in-right">
+                    <h2>Notre Impact</h2>
+                    <p style="color: var(--gray); margin-bottom: 2rem;">
+                        Des chiffres qui témoignent de notre engagement et de votre confiance
+                    </p>
+                    <div class="stats-grid">
+                        <div class="stat">
+                            <span class="stat-number">5000+</span>
+                            <span class="stat-label">Clients Satisfaits</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">200+</span>
+                            <span class="stat-label">Produits</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">24h</span>
+                            <span class="stat-label">Livraison Express</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">98%</span>
+                            <span class="stat-label">Satisfaction Client</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section Équipe -->
+            <div class="team-section">
+                <h2>Notre Équipe</h2>
+                <div class="team-grid">
+                    <div class="team-member">
+                        <div class="member-avatar">
+                            <i class="fas fa-user-md"></i>
+                        </div>
+                        <h3 class="member-name">Adem jaffali</h3>
+                        <p class="member-role">Pharmacien Fondateur</p>
+                        <p class="member-bio">15 ans d'expérience en pharmacie et nutrition sportive.</p>
+                    </div>
+                    <div class="team-member">
+                        <div class="member-avatar">
+                            <i class="fas fa-user-nurse"></i>
+                        </div>
+                        <h3 class="member-name">Ilhem abidi</h3>
+                        <p class="member-role">Responsable Qualité</p>
+                        <p class="member-bio">Spécialiste en contrôle qualité des compléments alimentaires.</p>
+                    </div>
+                    <div class="team-member">
+                        <div class="member-avatar">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3 class="member-name">Adil</h3>
+                        <p class="member-role">Service Client</p>
+                        <p class="member-bio">À votre écoute pour tous vos besoins et questions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Tunisia Health Shop</h3>
+                <p>Votre pharmacie en ligne de confiance pour des produits de santé authentiques en Tunisie. Qualité, sécurité et service exceptionnel.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Liens Rapides</h3>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="products.html">Produits</a></li>
+                    <li><a href="about.html">À Propos</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="shipment.html">panier</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Catégories</h3>
+                <ul>
+                    <li><a href="products.html?category=vitamins">Vitamines</a></li>
+                    <li><a href="products.html?category=sports">Nutrition Sportive</a></li>
+                    <li><a href="products.html?category=beauty">Beauté & Soins</a></li>
+                    <li><a href="products.html?category=immune">Immunité</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Issatkas, Tunis 1200</p>
+                <p><i class="fas fa-phone"></i> +216 50 123 456</p>
+                <p><i class="fas fa-envelope"></i> contact@tunisiahealthshop.tn</p>
+                <p><i class="fas fa-clock"></i> Lun - Ven: 8h-18h, Sam: 9h-13h</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Tunisia Health Shop. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/search.js"></script>
+</body>
+</html>

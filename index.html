@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tunisia health shop - Votre Pharmacie en Ligne</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/products.css">
+</head>
+<body>
+    <!-- Header will be loaded here -->
+    <div id="header-container">
+        <div style="text-align: center; padding: 20px; background: #ffeb3b; color: #333;">
+            Loading header...
+        </div>
+    </div>
+
+    <!-- Your existing content -->
+    <section class="hero hero-bg">
+        <div class="container">
+            <div class="hero-content animate-fade-in-up">
+                <h1>Votre Santé, Notre Priorité</h1>
+                <p class="hero-description">
+                    Découvrez notre large gamme de compléments alimentaires, vitamines et produits de santé 
+                    authentiques livrés directement à votre porte en Tunisie. Qualité garantie, service exceptionnel.
+                </p>
+                <div class="hero-buttons">
+                    <a href="products.html" class="btn btn-primary btn-lg">
+                        <i class="fas fa-shopping-bag"></i>
+                        Acheter Maintenant
+                    </a>
+                    <a href="#features" class="btn btn-secondary btn-lg">
+                        <i class="fas fa-info-circle"></i>
+                        En Savoir Plus
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section section-bg" id="features">
+        <div class="container">
+            <h2 class="section-title">Pourquoi Choisir Tunisia health shop ?</h2>
+            <div class="features-grid grid-4">
+                <div class="feature-card card animate-fade-in-up">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>100% Authentique</h3>
+                    <p>Tous nos produits proviennent de fabricants et distributeurs agréés avec certificats d'authenticité.</p>
+                </div>
+                <div class="feature-card card animate-fade-in-up">
+                    <i class="fas fa-truck-fast"></i>
+                    <h3>Livraison Rapide</h3>
+                    <p>Livraison dans toute la Tunisie en 24-48 heures. Gratuite à partir de 100 TND d'achat.</p>
+                </div>
+                <div class="feature-card card animate-fade-in-up">
+                    <i class="fas fa-user-md"></i>
+                    <h3>Pharmaciens Experts</h3>
+                    <p>Conseils personnalisés par nos pharmaciens diplômés pour un accompagnement de qualité.</p>
+                </div>
+                <div class="feature-card card animate-fade-in-up">
+                    <i class="fas fa-lock"></i>
+                    <h3>Paiement Sécurisé</h3>
+                    <p>Paiements cryptés et sécurisés pour votre tranquillité d'esprit. Multiples moyens de paiement.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="section gradient-bg">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">Nos Catégories</h2>
+            <div class="categories-grid grid-4">
+                <div class="category-card card animate-slide-in-left">
+                    <i class="fas fa-capsules"></i>
+                    <h3>Vitamines & Compléments</h3>
+                    <p>Vitamines essentielles pour votre bien-être quotidien et santé optimale.</p>
+                    <a href="products.html?category=vitamins" class="btn btn-outline">Explorer</a>
+                </div>
+                <div class="category-card card animate-fade-in-up">
+                    <i class="fas fa-dumbbell"></i>
+                    <h3>Nutrition Sportive</h3>
+                    <p>Compléments pour athletes et sportifs pour performance et récupération.</p>
+                    <a href="products.html?category=sports" class="btn btn-outline">Explorer</a>
+                </div>
+                <div class="category-card card animate-fade-in-up">
+                    <i class="fas fa-spa"></i>
+                    <h3>Beauté & Soins</h3>
+                    <p>Produits naturels pour la peau, cheveux et bien-être général.</p>
+                    <a href="products.html?category=beauty" class="btn btn-outline">Explorer</a>
+                </div>
+                <div class="category-card card animate-slide-in-right">
+                    <i class="fas fa-shield-virus"></i>
+                    <h3>Système Immunitaire</h3>
+                    <p>Renforcez vos défenses naturelles avec nos produits spécialisés.</p>
+                    <a href="products.html?category=immune" class="btn btn-outline">Explorer</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="section section-bg">
+        <div class="container">
+            <h2 class="section-title">Produits Populaires</h2>
+            <div class="products-grid" id="featuredProducts">
+                <!-- Produits chargés par JavaScript -->
+            </div>
+            <div class="text-center mt-3">
+                <a href="products.html" class="btn btn-primary btn-lg">
+                    <i class="fas fa-store"></i>
+                    Voir Tous les Produits
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section gradient-bg">
+        <div class="container">
+            <div class="newsletter-content text-center animate-fade-in-up">
+                <h2 style="color: white;">Restez Informé</h2>
+                <p style="color: rgba(255,255,255,0.9); margin-bottom: 2rem;">
+                    Recevez nos offres spéciales, nouveaux produits et conseils santé directement dans votre boîte email.
+                </p>
+                <form class="newsletter-form">
+                    <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; max-width: 500px; margin: 0 auto;">
+                        <input type="email" placeholder="Votre adresse email" required 
+                               style="flex: 1; min-width: 250px; padding: 1rem; border: none; border-radius: var(--radius);">
+                        <button type="submit" class="btn btn-secondary">
+                            <i class="fas fa-paper-plane"></i>
+                            S'abonner
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Tunisia health shop</h3>
+                <p>Votre pharmacie en ligne de confiance pour des produits de santé authentiques en Tunisie. Qualité, sécurité et service exceptionnel.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Liens Rapides</h3>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="products.html">Produits</a></li>
+                    <li><a href="about.html">À Propos</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="shipment.html">panier</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Catégories</h3>
+                <ul>
+                    <li><a href="products.html?category=vitamins">Vitamines</a></li>
+                    <li><a href="products.html?category=sports">Nutrition Sportive</a></li>
+                    <li><a href="products.html?category=beauty">Beauté & Soins</a></li>
+                    <li><a href="products.html?category=immune">Immunité</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p><i class="fas fa-map-marker-alt"></i> issatkas, Tunis 1200</p>
+                <p><i class="fas fa-phone"></i> +216 56 855 654</p>
+                <p><i class="fas fa-envelope"></i> contact@pharmacare.tn</p>
+                <p><i class="fas fa-clock"></i> Lun - Ven: 8h-18h, Sam: 9h-13h</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Tunisia health shop. Tous droits réservés. | 
+               <a href="#" style="color: rgba(255,255,255,0.7);">Politique de confidentialité</a> | 
+               <a href="#" style="color: rgba(255,255,255,0.7);">Conditions d'utilisation</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="header.js"></script>
+    <script src="script.js"></script>
+    <script src="products.js"></script>
+    <script src="search.js"></script>
+    <script src="navigation.js"></script>
+
+    <script>
+        // Products data
+        window.products = [
+            {
+                id: 1,
+                name: "Vitamine C 1000mg",
+                category: "vitamins",
+                price: 25.90,
+                originalPrice: 29.90,
+                image: "https://via.placeholder.com/300x300/4CAF50/white?text=Vitamine+C",
+                description: "Vitamine C à libération prolongée pour une immunité renforcée",
+                badge: "Populaire"
+            },
+            {
+                id: 2,
+                name: "Whey Protein",
+                category: "sports",
+                price: 89.90,
+                image: "https://via.placeholder.com/300x300/2196F3/white?text=Whey+Protein",
+                description: "Protéine de lactosérum pour la récupération musculaire",
+                badge: "Nouveau"
+            },
+            {
+                id: 3,
+                name: "Collagène Marin",
+                category: "beauty",
+                price: 45.50,
+                originalPrice: 52.00,
+                image: "https://via.placeholder.com/300x300/E91E63/white?text=Collagène",
+                description: "Collagène pur pour une peau ferme et hydratée",
+                badge: "Promo"
+            },
+            {
+                id: 4,
+                name: "Zinc + Vitamine D",
+                category: "immune",
+                price: 32.75,
+                image: "https://via.placeholder.com/300x300/FF9800/white?text=Zinc+VitD",
+                description: "Complément pour renforcer le système immunitaire",
+                badge: null
+            }
+        ];
+
+        // Charger les produits populaires sur la page d'accueil
+        document.addEventListener('DOMContentLoaded', function() {
+            // Wait for header to load
+            setTimeout(() => {
+                const featuredGrid = document.getElementById('featuredProducts');
+                if (featuredGrid) {
+                    const featuredProducts = window.products.slice(0, 4);
+                    featuredGrid.innerHTML = featuredProducts.map(product => `
+                        <div class="product-card animate-fade-in-up">
+                            <div class="product-image">
+                                <img src="${product.image}" alt="${product.name}">
+                                ${product.badge ? `<div class="product-badge">${product.badge}</div>` : ''}
+                            </div>
+                            <div class="product-info">
+                                <span class="product-category">${getCategoryName(product.category)}</span>
+                                <h3 class="product-title">${product.name}</h3>
+                                <p class="product-description">${product.description}</p>
+                                <div class="product-price">
+                                    ${product.originalPrice ? 
+                                        `<span class="product-price-original">${product.originalPrice.toFixed(2)} TND</span>` : 
+                                        ''
+                                    }
+                                    ${product.price.toFixed(2)} TND
+                                </div>
+                                <div class="product-actions">
+                                    <button class="add-to-cart" data-id="${product.id}">
+                                        <i class="fas fa-cart-plus"></i>
+                                        Ajouter au Panier
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    `).join('');
+
+                    // Add event listeners to add-to-cart buttons
+                    document.querySelectorAll('.add-to-cart').forEach(button => {
+                        button.addEventListener('click', function() {
+                            const productId = parseInt(this.getAttribute('data-id'));
+                            const product = window.products.find(p => p.id === productId);
+                            if (product) {
+                                if (window.addToCart) {
+                                    window.addToCart(product);
+                                }
+                                if (window.updateHeaderCartCount) {
+                                    const currentCount = parseInt(document.querySelector('.cart-count').textContent) || 0;
+                                    window.updateHeaderCartCount(currentCount + 1);
+                                }
+                            }
+                        });
+                    });
+                }
+
+                // Gestion de la newsletter
+                const newsletterForm = document.querySelector('.newsletter-form');
+                if (newsletterForm) {
+                    newsletterForm.addEventListener('submit', function(e) {
+                        e.preventDefault();
+                        const email = this.querySelector('input[type="email"]').value;
+                        if (window.pharmaCareApp && window.pharmaCareApp.showNotification) {
+                            window.pharmaCareApp.showNotification('Merci pour votre inscription à notre newsletter!', 'success');
+                        } else {
+                            alert('Merci pour votre inscription à notre newsletter!');
+                        }
+                        this.reset();
+                    });
+                }
+            }, 100);
+
+            function getCategoryName(category) {
+                const categories = {
+                    'vitamins': 'Vitamines',
+                    'sports': 'Nutrition Sportive',
+                    'beauty': 'Beauté & Soins',
+                    'immune': 'Système Immunitaire'
+                };
+                return categories[category] || category;
+            }
+        });
+    </script>
+</body>
+</html>
